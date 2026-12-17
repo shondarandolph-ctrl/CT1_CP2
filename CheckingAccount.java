@@ -29,7 +29,11 @@ public class CheckingAccount extends BankAccount {
         } else {
             System.out.println("Withdrawal completed with no overdraft fee.");
         }
-        System.out.printf("Current balance: $%.2f%n", getBalance());
+        
+System.out.printf("Current balance: %s$%.2f%n",
+        getBalance() < 0 ? "-" : "", Math.abs(getBalance()));
+
+
     }
 
     public void displayAccount() {

@@ -32,5 +32,14 @@ public class BankAccountTest {
         } catch (IllegalArgumentException exception) {
             System.out.println("Expected error: " + exception.getMessage());
         }
-    }
+    
+
+System.out.println("\n=== Test 5: Invalid Withdrawal ===");
+try {
+    regular.withdrawal(-50.00);
+} catch (IllegalArgumentException exception) {
+    System.out.println("Expected error: " + exception.getMessage());
+}
+
+}
 }
